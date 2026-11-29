@@ -5,6 +5,8 @@ Track: project development
 The studio homepage for https://chillnookstudio.github.io. It's one static page with a card for each project.
 
 ## 1. Files
+
+`LICENSE`: all rights reserved (see Copyright).
 | File | What it is |
 |---|---|
 | `index.html` | The homepage, with the project cards. It has no JavaScript and loads nothing from other sites. |
@@ -50,6 +52,11 @@ One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the 
 - **Status:** waiting on the student to add the property and send the verification code. The code then goes into `index.html` (meta tag) or the root of this folder (HTML file).
 - **After verifying:** Sitemaps → submit `sitemap.xml`. Then, under URL Inspection, request indexing for the homepage and each project page.
 
+## Copyright
+© 2026 Olivia · Chill Nook Studio. **All rights reserved.** See `LICENSE`.
+- Every page footer shows the © line, linked to the studio homepage.
+- The student chose this on purpose: no "ask to reuse" note and no open license. Don't add either unless they ask.
+
 ## 6. History
 - 2026-11-28: first build. Pastel cards, dark mode, the student's drawing as the avatar, 3 live projects and 3 coming-soon teasers. Checked in headless Chrome in both light and dark mode.
 - 2026-11-28: at the student's request, the avatar now shows the full drawing with the "I STAN U" lettering (it had been cropped to just the girl), and the frame changed from a circle to a rounded square. The student uploaded the full drawing as the GitHub org picture by hand, so the site and GitHub now match.
@@ -60,3 +67,4 @@ One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the 
 - 2026-11-28: The art section's stan line is back to "to be a big fan of them", and the closing line is now "So think of it as me cheering you on." (student's request).
 - 2026-11-28: **Published** at the student's go. Checked live: all pages and the avatar return 200, the 3 project links work, and the new About wording shows. Added a `.gitignore` (.DS_Store).
 - 2026-11-28: Added a studio-wide `robots.txt` and `sitemap.xml` (9 pages across all three sites) to prepare for Google Search Console.
+- 2026-11-28: The footer now reads "© 2026 Olivia · Chill Nook Studio. All rights reserved." on both pages. Added an all-rights-reserved `LICENSE` (the student's choice; no reuse note). The same © line and LICENSE were added to exhale, Feeling Compass and Piano Coach, and exhale's homepage now has a "made by Olivia · Chill Nook Studio" credit linking here.
