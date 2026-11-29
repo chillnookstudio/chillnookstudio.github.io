@@ -1,0 +1,6 @@
+# Chill Nook Studio — this file covers every site under chillnookstudio.github.io
+# (the homepage, /feeling-compass/, and /piano-practice-coach/).
+User-agent: *
+Allow: /
+
+Sitemap: https://chillnookstudio.github.io/sitemap.xml

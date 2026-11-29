@@ -13,6 +13,8 @@ The studio homepage for https://chillnookstudio.github.io. It's one static page 
 | `avatar.jpg` | The studio avatar, 480×480. It's a square crop of the student's own drawing (the girl plus the "I STAN U" lettering; the signature is outside the crop), with all hidden photo data (EXIF) removed. It's shown as a rounded square, because a circle would clip the "I". It matches the GitHub org picture. |
 | `favicon.svg` | Small moonlit-window tab icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as-is |
+| `robots.txt` | Tells search engines they're welcome, and where the sitemap is. **It covers every site under chillnookstudio.github.io**, because Google only reads the robots.txt at the top of an address. |
+| `sitemap.xml` | A list of every page on the homepage, Feeling Compass and Piano Practice Coach, for Google Search Console. **When you add a project or page, add it here.** |
 
 The full-size avatar for GitHub uploads (`chillnook-avatar-1024.png`) lives **outside** this folder in `../chillnook-home-originals/`, so it never gets published by accident.
 
@@ -29,7 +31,9 @@ To add or change a project, copy one `<li>` card in `index.html`. Cards under "b
 - The homepage shows no personal name. The About page signs the note "— Olivia" and says "high school student in California." Both details already appear on exhalebetween.com/about, so nothing new is shared.
 
 ## 4. Deploy (GitHub Pages)
-> ⏸ Not deployed yet. Waiting on the student's go-ahead.
+> ✅ **Live since 2026-11-28** at https://chillnookstudio.github.io/ (repo chillnookstudio/chillnookstudio.github.io, Pages from `main`, HTTPS on). The commands below are what was run.
+>
+> **To publish an update:** `git add -A && git commit -m "…" && git push` from this folder. It's live in about a minute; GitHub can show the old version for up to 10 minutes.
 
 ```sh
 cd chillnook-home
@@ -41,7 +45,12 @@ The site goes live at https://chillnookstudio.github.io/ after about 1 minute. I
 
 **Org avatar (done by hand):** github.com → Your organizations → Chill Nook Studio → Settings → Profile picture → upload `chillnook-avatar-1024.png`.
 
-## 5. History
+## 5. Google Search Console
+One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the homepage, `/feeling-compass/` and `/piano-practice-coach/`. (exhale has its own property for exhalebetween.com.)
+- **Status:** waiting on the student to add the property and send the verification code. The code then goes into `index.html` (meta tag) or the root of this folder (HTML file).
+- **After verifying:** Sitemaps → submit `sitemap.xml`. Then, under URL Inspection, request indexing for the homepage and each project page.
+
+## 6. History
 - 2026-11-28: first build. Pastel cards, dark mode, the student's drawing as the avatar, 3 live projects and 3 coming-soon teasers. Checked in headless Chrome in both light and dark mode.
 - 2026-11-28: at the student's request, the avatar now shows the full drawing with the "I STAN U" lettering (it had been cropped to just the girl), and the frame changed from a circle to a rounded square. The student uploaded the full drawing as the GitHub org picture by hand, so the site and GitHub now match.
 - 2026-11-28: Piano Practice Coach moved into the org; its card now links to chillnookstudio.github.io/piano-practice-coach/.
@@ -49,3 +58,5 @@ The site goes live at https://chillnookstudio.github.io/ after about 1 minute. I
 - 2026-11-28: About page edits from the student: a new "note from me" in their own words, a broader nook line ("a little corner that's just yours"), and a corrected art section (drawn digitally in Procreate; the girl holds a moon-and-star K-pop light stick, not headphones). The avatar alt text was fixed on both pages. "What every project promises" is unchanged.
 - 2026-11-28: Wording now centers students without excluding anyone (student's choice). About tagline: "…for students, and anyone who needs them." Promise: "Made by a student, for students, and open to everyone." The homepage tagline and the search/preview descriptions on both pages match.
 - 2026-11-28: The art section's stan line is back to "to be a big fan of them", and the closing line is now "So think of it as me cheering you on." (student's request).
+- 2026-11-28: **Published** at the student's go. Checked live: all pages and the avatar return 200, the 3 project links work, and the new About wording shows. Added a `.gitignore` (.DS_Store).
+- 2026-11-28: Added a studio-wide `robots.txt` and `sitemap.xml` (9 pages across all three sites) to prepare for Google Search Console.
