@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https://chillnookstudio.goatcounter.com; connect-src https://chillnookstudio.goatcounter.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>About · Chill Nook Studio</title>
   <meta name="description" content="Chill Nook Studio is a tiny studio run by a high school student, making calm, simple web things for students, and anyone who needs them.">
@@ -71,8 +71,11 @@
     </main>
 
     <footer>
-      <p><a href="../">Home</a> · © 2026 Olivia · Chill Nook Studio. All rights reserved.</p>
+      <p><a href="../">Home</a> · <a href="../privacy/">Privacy</a> · © 2026 Olivia · Chill Nook Studio. All rights reserved.</p>
     </footer>
   </div>
+  <!-- Anonymous visit counter (no cookies, no personal data). See the privacy page. -->
+  <script src="../js/count-setup.js"></script>
+  <script data-goatcounter="https://chillnookstudio.goatcounter.com/count" async src="../js/count.js"></script>
 </body>
 </html>

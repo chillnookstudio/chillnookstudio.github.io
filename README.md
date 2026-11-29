@@ -7,6 +7,7 @@ The studio homepage for https://chillnookstudio.github.io. It's one static page 
 ## 1. Files
 
 `LICENSE`: all rights reserved (see Copyright).
+`privacy/index.html`: the studio privacy page (no accounts, no cookies, anonymous visit counts, GitHub hosting, links to each project's privacy page). It's linked from the footer on every page.
 | File | What it is |
 |---|---|
 | `index.html` | The homepage, with the project cards. It has no JavaScript and loads nothing from other sites. |
@@ -27,10 +28,17 @@ The full-size avatar for GitHub uploads (`chillnook-avatar-1024.png`) lives **ou
 To add or change a project, copy one `<li>` card in `index.html`. Cards under "brewing in the nook" are `<div>`s with a `coming soon` badge. Live projects are `<a class="card">` links.
 
 ## 3. Privacy facts
-- No cookies, analytics, trackers, fonts from other sites, or scripts.
+- No cookies, trackers, or fonts from other sites. The only script is the anonymous GoatCounter visit counter (self-hosted; see Visit counter).
 - A CSP meta tag on both pages blocks all scripts, inline styles and outside resources. Only this site's own stylesheet and images are allowed.
 - The avatar has no EXIF or location data. It was checked after export.
 - The homepage shows no personal name. The About page signs the note "— Olivia" and says "high school student in California." Both details already appear on exhalebetween.com/about, so nothing new is shared.
+
+## Visit counter (GoatCounter)
+- Anonymous visit counts, with no cookies and no personal data. Dashboard: https://chillnookstudio.goatcounter.com (one counter for the homepage, Feeling Compass and Piano Coach; exhale has its own).
+- Files: `js/count.js` (GoatCounter's script, self-hosted, ISC license) and `js/count-setup.js` (our settings: "/about/index.html" and "/about/" count as one page; anything after "?" is dropped).
+- The security lock (CSP) allows only `https://chillnookstudio.goatcounter.com` for this.
+- To stop counting your own visits on a device, open the site with `#toggle-goatcounter` at the end of the address. Do it again to undo.
+- Counting is switched off automatically on your own computer (localhost).
 
 ## 4. Deploy (GitHub Pages)
 > ✅ **Live since 2026-11-28** at https://chillnookstudio.github.io/ (repo chillnookstudio/chillnookstudio.github.io, Pages from `main`, HTTPS on). The commands below are what was run.
@@ -66,5 +74,7 @@ One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the 
 - 2026-11-28: Wording now centers students without excluding anyone (student's choice). About tagline: "…for students, and anyone who needs them." Promise: "Made by a student, for students, and open to everyone." The homepage tagline and the search/preview descriptions on both pages match.
 - 2026-11-28: The art section's stan line is back to "to be a big fan of them", and the closing line is now "So think of it as me cheering you on." (student's request).
 - 2026-11-28: **Published** at the student's go. Checked live: all pages and the avatar return 200, the 3 project links work, and the new About wording shows. Added a `.gitignore` (.DS_Store).
-- 2026-11-28: Added a studio-wide `robots.txt` and `sitemap.xml` (9 pages across all three sites) to prepare for Google Search Console.
+- 2026-11-28: Added a studio-wide `robots.txt` and `sitemap.xml` (10 pages as of the privacy page) to prepare for Google Search Console.
 - 2026-11-28: The footer now reads "© 2026 Olivia · Chill Nook Studio. All rights reserved." on both pages. Added an all-rights-reserved `LICENSE` (the student's choice; no reuse note). The same © line and LICENSE were added to exhale, Feeling Compass and Piano Coach, and exhale's homepage now has a "made by Olivia · Chill Nook Studio" credit linking here.
+- 2026-11-28: Added the studio-wide anonymous visit counter (GoatCounter, code `chillnookstudio`) to both pages. The CSP now allows our own scripts and only that counter. The same counter was added to Feeling Compass and Piano Coach.
+- 2026-11-28: Added a privacy page (`privacy/`) at the student's request, linked from every footer and added to `sitemap.xml` (now 10 pages).
