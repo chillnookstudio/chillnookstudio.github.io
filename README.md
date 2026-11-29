@@ -22,6 +22,8 @@ The studio homepage for https://chillnookstudio.github.io. It's one static page 
 The full-size avatar for GitHub uploads (`chillnook-avatar-1024.png`) lives **outside** this folder in `../chillnook-home-originals/`, so it never gets published by accident.
 
 ## 2. Projects listed
+
+**Adding a new project?** Follow `../workflows/new-studio-project.md` (it lives outside this repo, in the main Desktop/claude folder). It lists every place that has to change: the card, sitemap, privacy links, counter, ©, LICENSE and READMEs.
 - **Live:** Feeling Compass (chillnookstudio.github.io/feeling-compass/), exhale (exhalebetween.com, which stays in its own repo, not moved), and Piano Practice Coach (chillnookstudio.github.io/piano-practice-coach/, moved into the org 2026-11-28).
 - **Coming soon (no links):** Mood K-Pop Mix, Dear Elsewhere 여기, and Cornell Note-Taker.
 
@@ -79,3 +81,4 @@ One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the 
 - 2026-11-28: Added the studio-wide anonymous visit counter (GoatCounter, code `chillnookstudio`) to both pages. The CSP now allows our own scripts and only that counter. The same counter was added to Feeling Compass and Piano Coach.
 - 2026-11-28: Added a privacy page (`privacy/`) at the student's request, linked from every footer and added to `sitemap.xml` (now 10 pages).
 - 2026-11-28: Added the Google Search Console verification meta tag to `index.html`.
+- 2026-11-28: README now points to the new-project checklist (`workflows/new-studio-project.md`).
