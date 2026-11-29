@@ -161,3 +161,21 @@ footer a { color: var(--ink-soft); }
 }
 .note p { margin: 0 0 10px; }
 .note .sign { margin: 0; font-weight: 700; color: var(--accent); }
+
+/* ── featured project (exhale) ── */
+.grid > li.featured { grid-column: 1 / -1; }
+.featured .card {
+  padding: 26px;
+  gap: 20px;
+  align-items: center;
+  background: linear-gradient(135deg, var(--sky) 0%, var(--card) 70%);
+  border: 2px solid var(--sky);
+}
+.featured .icon { width: 76px; height: 76px; border-radius: 22px; background: var(--card); }
+.featured .icon svg { width: 42px; height: 42px; }
+.featured h4 { font-size: 1.6rem; margin: 6px 0 6px; }
+.featured p { font-size: 1.04rem; }
+.badge.star { margin-top: 0; background: var(--card); color: var(--accent); border: 1px solid var(--line); }
+@media (max-width: 520px) {
+  .featured .card { flex-direction: column; align-items: flex-start; padding: 22px; }
+}

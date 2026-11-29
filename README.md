@@ -25,7 +25,9 @@ The full-size avatar for GitHub uploads (`chillnook-avatar-1024.png`) lives **ou
 
 **Adding a new project?** Follow `../workflows/new-studio-project.md` (it lives outside this repo, in the main Desktop/claude folder). It lists every place that has to change: the card, sitemap, privacy links, counter, ©, LICENSE and READMEs.
 Live projects are grouped by **category** under "projects" (layout A, chosen by the student 2026-11-28):
-- **wellness:** Feeling Compass (chillnookstudio.github.io/feeling-compass/) and exhale (exhalebetween.com, which stays in its own repo, not moved)
+- **wellness:** exhale (exhalebetween.com, which stays in its own repo, not moved) and Feeling Compass (chillnookstudio.github.io/feeling-compass/)
+
+**Featured card:** exhale is shown first in wellness as a full-width **featured** card (`<li class="featured">`, styles at the end of `css/style.css`). It has a soft sky tint, a bigger icon, and the badge "★ its own little home", because it's the one project with its own domain and in-person outreach. On purpose, the wording does **not** say "main" or "top": the student wants every project to feel equally important, with exhale as its own thing within the studio. Its link is `https://exhalebetween.com/?ref=studio`, so exhale's own GoatCounter (exhalebetween.goatcounter.com) can show visits that came from the studio. exhale's service worker uses `ignoreSearch`, so the tag also works offline. To feature a different project, move `class="featured"` and the badge to that card's `<li>`.
 - **music:** Piano Practice Coach (chillnookstudio.github.io/piano-practice-coach/) and Mood K-Pop Mix (chillnookstudio.github.io/mood-kpop-mix/, launched 2026-11-29)
 
 **Brewing in the nook** (coming soon, no links), each with a category tag:
@@ -93,3 +95,4 @@ One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the 
 - 2026-11-28: README now points to the new-project checklist (`workflows/new-studio-project.md`).
 - 2026-11-28: Live projects are now grouped by category (wellness, music), with small uppercase labels. Brewing cards got category tags (music, writing, academics). Card titles changed from h3 to h4 so the category labels can be the h3s. Checked in light and dark mode.
 - 2026-11-29: **Mood K-Pop Mix launched.** Its card moved from "brewing in the nook" into **music** (now a live link to chillnookstudio.github.io/mood-kpop-mix/), with an updated description. Added its privacy page to `privacy/index.html` and 2 pages to `sitemap.xml` (now 12). Brewing now shows Dear Elsewhere 여기 and Cornell Note-Taker.
+- 2026-11-29: **exhale featured.** At the student's request, exhale is now the first card in wellness. It spans the full row with a sky tint, a bigger icon, the badge "★ its own little home" and "Visit exhalebetween.com →". The badge first said "main project"; the student changed it so no other project looks less important. The link now has `?ref=studio` for exhale's counter. Feeling Compass, music and brewing are unchanged. Checked at desktop width, in light and dark mode, and for console errors.
