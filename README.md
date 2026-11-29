@@ -57,7 +57,7 @@ The site goes live at https://chillnookstudio.github.io/ after about 1 minute. I
 
 ## 5. Google Search Console
 One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the homepage, `/feeling-compass/` and `/piano-practice-coach/`. (exhale has its own property for exhalebetween.com.)
-- **Status:** waiting on the student to add the property and send the verification code. The code then goes into `index.html` (meta tag) or the root of this folder (HTML file).
+- **Status:** the verification meta tag (`google-site-verification`) has been in `index.html` since 2026-11-28. **Never remove it**, or Google will un-verify the property.
 - **After verifying:** Sitemaps → submit `sitemap.xml`. Then, under URL Inspection, request indexing for the homepage and each project page.
 
 ## Copyright
@@ -78,3 +78,4 @@ One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the 
 - 2026-11-28: The footer now reads "© 2026 Olivia · Chill Nook Studio. All rights reserved." on both pages. Added an all-rights-reserved `LICENSE` (the student's choice; no reuse note). The same © line and LICENSE were added to exhale, Feeling Compass and Piano Coach, and exhale's homepage now has a "made by Olivia · Chill Nook Studio" credit linking here.
 - 2026-11-28: Added the studio-wide anonymous visit counter (GoatCounter, code `chillnookstudio`) to both pages. The CSP now allows our own scripts and only that counter. The same counter was added to Feeling Compass and Piano Coach.
 - 2026-11-28: Added a privacy page (`privacy/`) at the student's request, linked from every footer and added to `sitemap.xml` (now 10 pages).
+- 2026-11-28: Added the Google Search Console verification meta tag to `index.html`.
