@@ -17,7 +17,7 @@ The studio homepage for https://chillnookstudio.github.io. It's one static page 
 | `favicon.svg` | Small moonlit-window tab icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as-is |
 | `robots.txt` | Tells search engines they're welcome, and where the sitemap is. **It covers every site under chillnookstudio.github.io**, because Google only reads the robots.txt at the top of an address. |
-| `sitemap.xml` | A list of every page on the homepage, Feeling Compass and Piano Practice Coach, for Google Search Console. **When you add a project or page, add it here.** |
+| `sitemap.xml` | A list of every page on the homepage, Feeling Compass, Piano Practice Coach and Mood K-Pop Mix, for Google Search Console. **When you add a project or page, add it here.** |
 
 The full-size avatar for GitHub uploads (`chillnook-avatar-1024.png`) lives **outside** this folder in `../chillnook-home-originals/`, so it never gets published by accident.
 
@@ -26,10 +26,9 @@ The full-size avatar for GitHub uploads (`chillnook-avatar-1024.png`) lives **ou
 **Adding a new project?** Follow `../workflows/new-studio-project.md` (it lives outside this repo, in the main Desktop/claude folder). It lists every place that has to change: the card, sitemap, privacy links, counter, ©, LICENSE and READMEs.
 Live projects are grouped by **category** under "projects" (layout A, chosen by the student 2026-11-28):
 - **wellness:** Feeling Compass (chillnookstudio.github.io/feeling-compass/) and exhale (exhalebetween.com, which stays in its own repo, not moved)
-- **music:** Piano Practice Coach (chillnookstudio.github.io/piano-practice-coach/)
+- **music:** Piano Practice Coach (chillnookstudio.github.io/piano-practice-coach/) and Mood K-Pop Mix (chillnookstudio.github.io/mood-kpop-mix/, launched 2026-11-29)
 
 **Brewing in the nook** (coming soon, no links), each with a category tag:
-- Mood K-Pop Mix: music
 - Dear Elsewhere 여기: writing (a placeholder category; the student may rename it)
 - Cornell Note-Taker: academics
 
@@ -46,7 +45,7 @@ How to edit `index.html`:
 - The homepage shows no personal name. The About page signs the note "— Olivia" and says "high school student in California." Both details already appear on exhalebetween.com/about, so nothing new is shared.
 
 ## Visit counter (GoatCounter)
-- Anonymous visit counts, with no cookies and no personal data. Dashboard: https://chillnookstudio.goatcounter.com (one counter for the homepage, Feeling Compass and Piano Coach; exhale has its own).
+- Anonymous visit counts, with no cookies and no personal data. Dashboard: https://chillnookstudio.goatcounter.com (one counter for the homepage, Feeling Compass, Piano Coach and Mood K-Pop Mix; exhale has its own).
 - Files: `js/count.js` (GoatCounter's script, self-hosted, ISC license) and `js/count-setup.js` (our settings: "/about/index.html" and "/about/" count as one page; anything after "?" is dropped).
 - The security lock (CSP) allows only `https://chillnookstudio.goatcounter.com` for this.
 - To stop counting your own visits on a device, open the site with `#toggle-goatcounter` at the end of the address. Do it again to undo.
@@ -68,7 +67,7 @@ The site goes live at https://chillnookstudio.github.io/ after about 1 minute. I
 **Org avatar (done by hand):** github.com → Your organizations → Chill Nook Studio → Settings → Profile picture → upload `chillnook-avatar-1024.png`.
 
 ## 5. Google Search Console
-One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the homepage, `/feeling-compass/` and `/piano-practice-coach/`. (exhale has its own property for exhalebetween.com.)
+One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the homepage, `/feeling-compass/`, `/piano-practice-coach/` and `/mood-kpop-mix/`. (exhale has its own property for exhalebetween.com.)
 - **Status:** the verification meta tag (`google-site-verification`) has been in `index.html` since 2026-11-28. **Never remove it**, or Google will un-verify the property.
 - **After verifying:** Sitemaps → submit `sitemap.xml`. Then, under URL Inspection, request indexing for the homepage and each project page.
 
@@ -93,3 +92,4 @@ One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the 
 - 2026-11-28: Added the Google Search Console verification meta tag to `index.html`.
 - 2026-11-28: README now points to the new-project checklist (`workflows/new-studio-project.md`).
 - 2026-11-28: Live projects are now grouped by category (wellness, music), with small uppercase labels. Brewing cards got category tags (music, writing, academics). Card titles changed from h3 to h4 so the category labels can be the h3s. Checked in light and dark mode.
+- 2026-11-29: **Mood K-Pop Mix launched.** Its card moved from "brewing in the nook" into **music** (now a live link to chillnookstudio.github.io/mood-kpop-mix/), with an updated description. Added its privacy page to `privacy/index.html` and 2 pages to `sitemap.xml` (now 12). Brewing now shows Dear Elsewhere 여기 and Cornell Note-Taker.
