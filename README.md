@@ -1,0 +1,51 @@
+# Chill Nook Studio — homepage
+
+Track: project development
+
+The studio homepage for https://chillnookstudio.github.io. It's one static page with a card for each project.
+
+## 1. Files
+| File | What it is |
+|---|---|
+| `index.html` | The homepage, with the project cards. It has no JavaScript and loads nothing from other sites. |
+| `about/index.html` | The About page (chillnookstudio.github.io/about/). Edited by the student on 2026-11-28 and ready to deploy. The "note from me" is in the student's own words. |
+| `css/style.css` | Styles shared by both pages, including light and dark mode. |
+| `avatar.jpg` | The studio avatar, 480×480. It's a square crop of the student's own drawing (the girl plus the "I STAN U" lettering; the signature is outside the crop), with all hidden photo data (EXIF) removed. It's shown as a rounded square, because a circle would clip the "I". It matches the GitHub org picture. |
+| `favicon.svg` | Small moonlit-window tab icon |
+| `.nojekyll` | Tells GitHub Pages to serve the files as-is |
+
+The full-size avatar for GitHub uploads (`chillnook-avatar-1024.png`) lives **outside** this folder in `../chillnook-home-originals/`, so it never gets published by accident.
+
+## 2. Projects listed
+- **Live:** Feeling Compass (chillnookstudio.github.io/feeling-compass/), exhale (exhalebetween.com, which stays in its own repo, not moved), and Piano Practice Coach (chillnookstudio.github.io/piano-practice-coach/, moved into the org 2026-11-28).
+- **Coming soon (no links):** Mood K-Pop Mix, Dear Elsewhere 여기, and Cornell Note-Taker.
+
+To add or change a project, copy one `<li>` card in `index.html`. Cards under "brewing in the nook" are `<div>`s with a `coming soon` badge. Live projects are `<a class="card">` links.
+
+## 3. Privacy facts
+- No cookies, analytics, trackers, fonts from other sites, or scripts.
+- A CSP meta tag on both pages blocks all scripts, inline styles and outside resources. Only this site's own stylesheet and images are allowed.
+- The avatar has no EXIF or location data. It was checked after export.
+- The homepage shows no personal name. The About page signs the note "— Olivia" and says "high school student in California." Both details already appear on exhalebetween.com/about, so nothing new is shared.
+
+## 4. Deploy (GitHub Pages)
+> ⏸ Not deployed yet. Waiting on the student's go-ahead.
+
+```sh
+cd chillnook-home
+git init -b main && git add . && git commit -m "Studio homepage"
+gh repo create chillnookstudio/chillnookstudio.github.io --public --source=. --push
+gh api -X POST repos/chillnookstudio/chillnookstudio.github.io/pages -f "source[branch]=main" -f "source[path]=/"
+```
+The site goes live at https://chillnookstudio.github.io/ after about 1 minute. It doesn't affect `/feeling-compass/`, because project sites keep their own paths.
+
+**Org avatar (done by hand):** github.com → Your organizations → Chill Nook Studio → Settings → Profile picture → upload `chillnook-avatar-1024.png`.
+
+## 5. History
+- 2026-11-28: first build. Pastel cards, dark mode, the student's drawing as the avatar, 3 live projects and 3 coming-soon teasers. Checked in headless Chrome in both light and dark mode.
+- 2026-11-28: at the student's request, the avatar now shows the full drawing with the "I STAN U" lettering (it had been cropped to just the girl), and the frame changed from a circle to a rounded square. The student uploaded the full drawing as the GitHub org picture by hand, so the site and GitHub now match.
+- 2026-11-28: Piano Practice Coach moved into the org; its card now links to chillnookstudio.github.io/piano-practice-coach/.
+- 2026-11-28: added an About page (`about/`), linked from the homepage hero and footer. The CSS moved into the shared `css/style.css`, and the CSP was tightened (inline styles are no longer allowed). Both pages were checked in light and dark mode over a local server, and all files returned 200.
+- 2026-11-28: About page edits from the student: a new "note from me" in their own words, a broader nook line ("a little corner that's just yours"), and a corrected art section (drawn digitally in Procreate; the girl holds a moon-and-star K-pop light stick, not headphones). The avatar alt text was fixed on both pages. "What every project promises" is unchanged.
+- 2026-11-28: Wording now centers students without excluding anyone (student's choice). About tagline: "…for students, and anyone who needs them." Promise: "Made by a student, for students, and open to everyone." The homepage tagline and the search/preview descriptions on both pages match.
+- 2026-11-28: The art section's stan line is back to "to be a big fan of them", and the closing line is now "So think of it as me cheering you on." (student's request).
