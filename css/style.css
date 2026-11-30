@@ -126,6 +126,8 @@ a.card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(92, 70,
 .cat:first-of-type { margin-top: 6px; }
 /* Category tag on "brewing" cards */
 .badge.tag { background: transparent; border: 1px solid var(--line); color: var(--accent); }
+/* Optional small italic tagline under a card title (used by petalog) */
+.card p.card-tagline { margin: -2px 0 6px; font-size: .85rem; font-style: italic; color: var(--accent); }
 
 .soon .card { background: transparent; border: 2px dashed var(--line); box-shadow: none; }
 .badge {
