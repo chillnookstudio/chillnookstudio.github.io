@@ -28,6 +28,7 @@ Live projects are grouped by **category** under "projects" (layout A, chosen by 
 - **wellness:** exhale (exhalebetween.com, which stays in its own repo, not moved) and Feeling Compass (chillnookstudio.github.io/feeling-compass/)
 
 **Featured card:** exhale is shown first in wellness as a full-width **featured** card (`<li class="featured">`, styles at the end of `css/style.css`). It has a soft sky tint, a bigger icon, and the badge "★ its own little home", because it's the one project with its own domain and in-person outreach. On purpose, the wording does **not** say "main" or "top": the student wants every project to feel equally important, with exhale as its own thing within the studio. Its link is `https://exhalebetween.com/?ref=studio`, so exhale's own GoatCounter (exhalebetween.goatcounter.com) can show visits that came from the studio. exhale's service worker uses `ignoreSearch`, so the tag also works offline. To feature a different project, move `class="featured"` and the badge to that card's `<li>`.
+- **fitness:** corely (chillnookstudio.github.io/corely/, launched 2026-12-06). A new category, shown between wellness and music. The card uses the `card-tagline` class for "core workouts, made gentle".
 - **music:** Piano Practice Coach (chillnookstudio.github.io/piano-practice-coach/) and Mood K-Pop Mix (chillnookstudio.github.io/mood-kpop-mix/, launched 2026-11-29)
 
 **Brewing in the nook** (coming soon, no links), each with a category tag:
@@ -70,7 +71,7 @@ The site goes live at https://chillnookstudio.github.io/ after about 1 minute. I
 **Org avatar (done by hand):** github.com → Your organizations → Chill Nook Studio → Settings → Profile picture → upload `chillnook-avatar-1024.png`.
 
 ## 5. Google Search Console
-One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the homepage, `/feeling-compass/`, `/piano-practice-coach/` and `/mood-kpop-mix/`. (exhale has its own property for exhalebetween.com.)
+One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the homepage, `/feeling-compass/`, `/piano-practice-coach/`, `/mood-kpop-mix/` and `/corely/`. (exhale has its own property for exhalebetween.com.)
 - **Status:** the verification meta tag (`google-site-verification`) has been in `index.html` since 2026-11-28. **Never remove it**, or Google will un-verify the property.
 - **After verifying:** Sitemaps → submit `sitemap.xml`. Then, under URL Inspection, request indexing for the homepage and each project page.
 
@@ -100,3 +101,4 @@ One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the 
 - 2026-11-29: added Mood K-Pop Mix's new About page (`/mood-kpop-mix/about/`, a flip-through album) to `sitemap.xml` (now 13 pages).
 - 2026-11-29: **petalog added to "brewing in the nook"** (wellness, coming soon). Same card style as the others, with a line-drawn flower icon on a lilac circle, a small italic tagline "bloom within" (new `.card-tagline` class; needed because the CSP blocks inline styles), and the full description. No other cards changed. No link, sitemap or privacy changes, since it isn't live yet. Checked at desktop width and in light and dark mode.
 - 2026-11-29: shortened petalog's description at the student's request: "A garden that grows from your days. Check in, get a flower that matches your mood, and learn its real history. Each season, a new garden begins." Dropped "no sign-ups, no streaks" because the homepage header already says it and other cards don't repeat it.
+- 2026-12-06: **corely launched** (its own repo, chillnookstudio/corely). Added a new **fitness** category between wellness and music with corely's card (rose icon with a core ring and sparkle, tagline "core workouts, made gentle"). It was never in brewing, so nothing moved. Added corely's privacy page (`/corely/#/privacy`) to `privacy/index.html` and `/corely/` to `sitemap.xml` (now 14 pages). No other cards changed.
