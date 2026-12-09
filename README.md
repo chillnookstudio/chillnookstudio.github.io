@@ -33,7 +33,6 @@ Live projects are grouped by **category** under "projects" (layout A, chosen by 
 
 **Brewing in the nook** (coming soon, no links), each with a category tag:
 - Dear Elsewhere 여기: writing (a placeholder category; the student may rename it)
-- Cornell Note-Taker: academics
 - petalog: wellness (added 2026-11-29). It's the only card with a tagline ("bloom within"), shown under the title as `<p class="card-tagline">` (small italic, style in `css/style.css`). Other cards can use the same class if they ever get a tagline.
 
 How to edit `index.html`:
@@ -96,9 +95,10 @@ One **URL-prefix** property for `https://chillnookstudio.github.io/` covers the 
 - 2026-11-28: Added the Google Search Console verification meta tag to `index.html`.
 - 2026-11-28: README now points to the new-project checklist (`workflows/new-studio-project.md`).
 - 2026-11-28: Live projects are now grouped by category (wellness, music), with small uppercase labels. Brewing cards got category tags (music, writing, academics). Card titles changed from h3 to h4 so the category labels can be the h3s. Checked in light and dark mode.
-- 2026-11-29: **Mood K-Pop Mix launched.** Its card moved from "brewing in the nook" into **music** (now a live link to chillnookstudio.github.io/mood-kpop-mix/), with an updated description. Added its privacy page to `privacy/index.html` and 2 pages to `sitemap.xml` (now 12). Brewing now shows Dear Elsewhere 여기 and Cornell Note-Taker.
+- 2026-11-29: **Mood K-Pop Mix launched.** Its card moved from "brewing in the nook" into **music** (now a live link to chillnookstudio.github.io/mood-kpop-mix/), with an updated description. Added its privacy page to `privacy/index.html` and 2 pages to `sitemap.xml` (now 12). Brewing now shows Dear Elsewhere 여기 and Cornell Note-Taker (Cornell later removed, 2026-12-08).
 - 2026-11-29: **exhale featured.** At the student's request, exhale is now the first card in wellness. It spans the full row with a sky tint, a bigger icon, the badge "★ its own little home" and "Visit exhalebetween.com →". The badge first said "main project"; the student changed it so no other project looks less important. The link now has `?ref=studio` for exhale's counter. Feeling Compass, music and brewing are unchanged. Checked at desktop width, in light and dark mode, and for console errors.
 - 2026-11-29: added Mood K-Pop Mix's new About page (`/mood-kpop-mix/about/`, a flip-through album) to `sitemap.xml` (now 13 pages).
 - 2026-11-29: **petalog added to "brewing in the nook"** (wellness, coming soon). Same card style as the others, with a line-drawn flower icon on a lilac circle, a small italic tagline "bloom within" (new `.card-tagline` class; needed because the CSP blocks inline styles), and the full description. No other cards changed. No link, sitemap or privacy changes, since it isn't live yet. Checked at desktop width and in light and dark mode.
 - 2026-11-29: shortened petalog's description at the student's request: "A garden that grows from your days. Check in, get a flower that matches your mood, and learn its real history. Each season, a new garden begins." Dropped "no sign-ups, no streaks" because the homepage header already says it and other cards don't repeat it.
 - 2026-12-06: **corely launched** (its own repo, chillnookstudio/corely). Added a new **fitness** category between wellness and music with corely's card (rose icon with a core ring and sparkle, tagline "core workouts, made gentle"). It was never in brewing, so nothing moved. Added corely's privacy page (`/corely/#/privacy`) to `privacy/index.html` and `/corely/` to `sitemap.xml` (now 14 pages). No other cards changed.
+- 2026-12-08: **Cornell Note-Taker removed** from "brewing in the nook" (homepage reset). Brewing now shows Dear Elsewhere 여기 and petalog.
